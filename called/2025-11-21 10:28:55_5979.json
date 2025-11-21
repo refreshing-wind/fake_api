@@ -1,0 +1,19 @@
+{
+    "model": "mockv1",
+    "temperature": 1,
+    "top_p": 1,
+    "messages": [
+        {
+            "role": "system",
+            "content": "你是个无敌助手"
+        },
+        {
+            "role": "user",
+            "content": "你好"
+        }
+    ],
+    "stream": true,
+    "stream_options": {
+        "include_usage": true
+    }
+}
